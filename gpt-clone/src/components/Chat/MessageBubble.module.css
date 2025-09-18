@@ -1,0 +1,121 @@
+    .bubble {
+    max-width: 70%;
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+    margin: 0.5rem;
+    word-wrap: break-word;
+    display: inline-block;
+    animation: fadeIn 0.3s ease-in;
+    color: var(--text-primary);
+    background-color: var(--surface-bg);
+    }
+
+    /* Burbuja del usuario */
+    .user {
+    background-color: var(--bubble-user);
+    align-self: flex-end;
+    margin-left: auto;
+    border-bottom-right-radius: 0;
+    border-radius: 12px 12px 0 12px;
+    box-shadow: 0 2px 6px var(--shadow-user);
+    }
+
+    /* Burbuja del bot */
+    .bot {
+    background-color: var(--bubble-bot);
+    align-self: flex-start;
+    margin-right: auto;
+    border-bottom-left-radius: 0;
+    border-radius: 12px 12px 12px 0;
+    box-shadow: 0 2px 6px var(--shadow-bot);
+    }
+
+    /* Indicador de escritura */
+    .typing {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    margin-left: 0.5rem;
+    }
+
+    .typing span {
+    width: 6px;
+    height: 6px;
+    background-color: var(--accent-primary);
+    border-radius: 50%;
+    animation: blink 1.4s infinite ease-in-out;
+    }
+
+    .typing span:nth-child(2) {
+    animation-delay: 0.2s;
+    }
+
+    .typing span:nth-child(3) {
+    animation-delay: 0.4s;
+    }
+
+    .bubbleWrapper {
+    display: flex;
+    align-items: flex-start;
+    margin: 0.5rem 0;
+    }
+
+    .alignRight {
+    justify-content: flex-end;
+    flex-direction: row-reverse;
+    }
+
+    .alignLeft {
+    justify-content: flex-start;
+    }
+
+    .icon {
+    background-color: var(--surface-muted);
+    border-radius: 50%;
+    padding: 0.3rem;
+    height: 2rem;
+    width: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    margin-top: 0.4rem;
+    }
+
+    .paragraph {
+    margin: 0.5rem 0;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    }
+
+    .codeBlock {
+    background-color: var(--surface-muted);
+    padding: 1rem;
+    border-radius: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    overflow-x: auto;
+    margin: 0.5rem 0;
+    white-space: pre-wrap;
+    }
+
+    /* Animaciones */
+    @keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    }
+
+    @keyframes blink {
+    0%, 80%, 100% {
+        opacity: 0;
+    }
+    40% {
+        opacity: 1;
+    }
+    }

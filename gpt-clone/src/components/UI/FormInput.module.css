@@ -1,0 +1,33 @@
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.input {
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.errorInput {
+    border-color: #dc3545;
+}
+
+.errorText {
+    color: #dc3545;
+    font-size: 0.875rem;
+    margin-top: 0.3rem;
+}

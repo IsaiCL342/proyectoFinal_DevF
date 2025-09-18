@@ -1,0 +1,66 @@
+:root {
+  /*font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;*/
+  line-height: 1.5;
+  font-weight: 400;
+  --font-body: 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Victor Mono', monospace;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  display: block;
+  min-width: 320px;
+  min-height: 100vh;
+
+  /* ✅ Fondo dinámico según tema */
+  background-color: var(--surface-bg);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: var(--font-body);
+}
+
+a {
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: inherit;
+}
+a:hover {
+  color: var(--accent-hover);
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--accent-primary);
+  color: var(--text-on-button);
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.25s;
+}
+button:hover {
+  background-color: var(--accent-hover);
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* ❌ Elimina media query que sobrescribe tu sistema de temas */
+@media (prefers-color-scheme: light) {
+  /* No es necesario si usas data-theme */
+}
+
+* {
+  box-sizing: border-box;
+}

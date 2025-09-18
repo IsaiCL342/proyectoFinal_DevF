@@ -1,0 +1,133 @@
+    /* 🌞 Tema claro */
+    [data-theme="light"] {
+  /* 🎨 Fondo y superficie */
+    --surface-bg: #f0fdfc;
+    --card-bg: #ffffff;
+    --input-surface: #ffffff;
+    --surface-muted: #e6f7f5;
+    --surface-overlay: rgba(0, 0, 0, 0.04);
+
+    /* 🧾 Texto */
+    --text-primary: #00332e;
+    --text-secondary: #4f5b66;
+    --text-inverted: #ffffff;
+    --text-on-button: #ffffff;
+
+    /* 🧱 Bordes */
+    --border-default: #cceae7;
+    --border-hover: #00bfa6;
+    --border-focus: #009e8f;
+
+    /* 🎯 Botones y acciones */
+    --accent-primary: #00bfa6;
+    --accent-hover: #009e8f;
+    --btn-outline: transparent;
+    --btn-outline-hover: rgba(0, 191, 166, 0.1);
+    --btn-disabled: #e0e0e0;
+    --button-bg: var(--accent-primary);
+    --button-hover: var(--accent-hover);
+
+    /* ⚠️ Estados de error o peligro */
+    --danger-bg: #e63946;
+    --danger-hover: #c53030;
+
+    /* 🌫️ Sombras */
+    --shadow-user: rgba(0, 191, 166, 0.2);
+    --shadow-bot: rgba(41, 121, 255, 0.2);
+    --shadow-focus: rgba(0, 191, 166, 0.3);
+    --shadow-card: rgba(0, 0, 0, 0.05);
+
+    /* 💬 Burbujas de chat */
+    --bubble-user: #00bfa6;
+    --bubble-bot: #e0f7fa;
+    --text-on-user: #ffffff;
+    --text-on-bot: #00332e;
+    }
+
+    /* 🌚 Tema oscuro */
+    [data-theme="dark"] {
+    /* 🎨 Fondo y superficie */
+    --surface-bg: #0f1c2e;
+    --card-bg: #1a2b3c;
+    --input-surface: #1f2f3f;
+    --surface-muted: #223344;
+    --surface-overlay: rgba(0, 0, 0, 0.4);
+
+    /* 🧾 Texto */
+    --text-primary: #e0f7fa;
+    --text-secondary: #a0bfcf;
+    --text-inverted: #ffffff;
+    --text-on-button: #ffffff;
+
+    /* 🧱 Bordes */
+    --border-default: #2c3e50;
+    --border-hover: #00bfa6;
+    --border-focus: #82b1ff;
+
+    /* 🎯 Botones y acciones */
+    --accent-primary: #00bfa6;
+    --accent-hover: #009e8f;
+    --btn-outline: transparent;
+    --btn-outline-hover: rgba(0, 191, 166, 0.1);
+    --btn-disabled: #3f3f46;
+    --button-bg: var(--accent-primary);
+    --button-hover: var(--accent-hover);
+
+    /* ⚠️ Estados de error o peligro */
+    --danger-bg: #ef5350;
+    --danger-hover: #e53935;
+
+    /* 🌫️ Sombras */
+    --shadow-user: rgba(0, 191, 166, 0.2);
+    --shadow-bot: rgba(130, 177, 255, 0.2);
+    --shadow-focus: rgba(0, 191, 166, 0.3);
+    --shadow-card: rgba(0, 0, 0, 0.2);
+
+    /* 💬 Burbujas de chat */
+    --bubble-user: #00bfa6;
+    --bubble-bot: #1f2f3f;
+    --text-on-user: #ffffff;
+    --text-on-bot: #e0f7fa;
+    }
+
+    :root {
+    --font-body: 'Segoe UI', system-ui, sans-serif;
+    --font-mono: 'Victor Mono', monospace;
+    --font-chat: system-ui, sans-serif;
+    }
+
+    .mainWithSidebar {
+    margin-left: 220px;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    }
+
+    .main {
+    margin-left: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    }
+
+    html, body {
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    }
+
+    .fadeContainer {
+    opacity: 0;
+    transform: translateY(10px);
+    animation: fadeIn 0.4s ease forwards;
+    }
+
+    @keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    }
